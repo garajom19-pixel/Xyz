@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XYZ Furniture Shop</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #4b2e2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            background-color: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .btn {
+            background-color: #4b2e2e;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #ff9900;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>XYZ Furniture Shop</h1>
+    <p>High-Demand Premium Furniture Store</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Modern & Luxury Furniture for Your Dream Home</h1>
+</div>
+
+<div class="section">
+    <h2>Our Best Selling Products</h2>
+    <div class="products">
+
+        <div class="card">
+            <h3>Luxury Sofa</h3>
+            <p>Premium comfort sofa set.</p>
+            <button class="btn">Order Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Wooden Bed</h3>
+            <p>Strong and stylish wooden bed.</p>
+            <button class="btn">Order Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Dining Table</h3>
+            <p>Modern 6-seater dining table.</p>
+            <button class="btn">Order Now</button>
+        </div>
+
+    </div>
+</div>
+
+<div class="section">
+    <h2>About XYZ</h2>
+    <p>XYZ Furniture Shop is one of the most high-demand furniture stores, 
+    providing premium quality and modern designs at affordable prices.</p>
+</div>
+
+<footer>
+    <p>© 2026 XYZ Furniture Shop | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
